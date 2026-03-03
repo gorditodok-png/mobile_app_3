@@ -1,3 +1,125 @@
 <resources>
-    <string name="app_name">mobile app 3</string>
+    <string name="app_name">30 Days of Fitness</string>
+    <string name="day_format">Day %d</string>
+    <string name="detail_title">Детали упражнения</string>
+
+    <string name="tip_title_1">Morning Stretch</string>
+    <string name="tip_desc_1">Wake up your muscles.</string>
+    <string name="tip_full_1">Spend 10 minutes stretching your body to improve flexibility and blood flow after waking up.</string>
+
+    <string name="tip_title_2">Basic Squats</string>
+    <string name="tip_desc_2">Build leg strength.</string>
+    <string name="tip_full_2">Perform 3 sets of 15 squats. Keep your back straight and ensure your knees don\'t go past your toes.</string>
+
+    <string name="tip_title_3">Classic Plank</string>
+    <string name="tip_desc_3">Core stability.</string>
+    <string name="tip_full_3">Hold a plank for 45-60 seconds. Keep your body in a straight line from head to heels.</string>
+
+    <string name="tip_title_4">Push-ups</string>
+    <string name="tip_desc_4">Upper body power.</string>
+    <string name="tip_full_4">Do 3 sets of 12 push-ups. Focus on keeping your core tight and elbows at 45 degrees.</string>
+
+    <string name="tip_title_5">Pull-ups</string>
+    <string name="tip_desc_5">Upper body pull strength.</string>
+    <string name="tip_full_5">Pull yourself up until your chin clears the bar, then lower yourself slowly. Use assistance if needed.</string>
+
+    <string name="tip_title_6">Lunges</string>
+    <string name="tip_desc_6">Balance and glutes.</string>
+    <string name="tip_full_6">12 lunges per leg. Step forward and lower your hips until both knees are bent at 90 degrees.</string>
+
+    <string name="tip_title_7">The Walk</string>
+    <string name="tip_desc_7">Active recovery.</string>
+    <string name="tip_full_7">Take a brisk 30-minute walk outside. Enjoy the fresh air and keep a steady pace.</string>
+
+    <string name="tip_title_8">The Boat</string>
+    <string name="tip_desc_8">Lower back and core.</string>
+    <string name="tip_full_8">Lie on your stomach and lift your arms and legs off the floor. Hold for 5 seconds.</string>
+
+    <string name="tip_title_9">Burpees</string>
+    <string name="tip_desc_9">Ultimate challenge.</string>
+    <string name="tip_full_9">Squat, jump back to plank, jump forward, and jump up. Do 10-15 repetitions.</string>
+
+    <string name="tip_title_10">Ab Crunches</string>
+    <string name="tip_desc_10">Define your abs.</string>
+    <string name="tip_full_10">3 sets of 20 crunches. Lift only your shoulder blades off the floor.</string>
+
+    <string name="tip_title_11">High Knees</string>
+    <string name="tip_desc_11">Intense cardio.</string>
+    <string name="tip_full_11">Run in place, bringing your knees up to hip height for 60 seconds.</string>
+
+    <string name="tip_title_12">Wall Sit</string>
+    <string name="tip_desc_12">Isometric leg hold.</string>
+    <string name="tip_full_12">Lean against a wall and "sit" in the air for 45 seconds. Keep your thighs parallel to the ground.</string>
+
+    <string name="tip_title_13">Mountain Climbers</string>
+    <string name="tip_desc_13">Core and speed.</string>
+    <string name="tip_full_13">In a push-up position, drive your knees toward your chest as fast as possible for 45 seconds.</string>
+
+    <string name="tip_title_14">Bicycle Crunches</string>
+    <string name="tip_desc_14">Oblique workout.</string>
+    <string name="tip_full_14">Bring opposite elbow to opposite knee in a cycling motion for 20 reps per side.</string>
+
+    <string name="tip_title_15">Leg Raises</string>
+    <string name="tip_desc_15">Lower abs.</string>
+    <string name="tip_full_15">Slowly lift your legs to 90 degrees and lower them without touching the floor. 3 sets of 12.</string>
+
+    <string name="tip_title_16">Glute Bridges</string>
+    <string name="tip_desc_16">Posterior chain.</string>
+    <string name="tip_full_16">Lie on your back and lift your hips toward the ceiling. Squeeze your glutes at the top.</string>
+
+    <string name="tip_title_17">Shadow Boxing</string>
+    <string name="tip_desc_17">Coordination.</string>
+    <string name="tip_full_17">Throw punches into the air for 3 minutes. Keep your feet moving and core engaged.</string>
+
+    <string name="tip_title_18">Side Plank</string>
+    <string name="tip_desc_18">Lateral stability.</string>
+    <string name="tip_full_18">30 seconds on each side. Support your body with one elbow and the side of your foot.</string>
+
+    <string name="tip_title_19">Tricep Dips</string>
+    <string name="tip_desc_19">Reverse push-ups.</string>
+    <string name="tip_full_19">Use a chair or bench. Lower your body by bending your elbows, then push back up.</string>
+
+    <string name="tip_title_20">Superman</string>
+    <string name="tip_desc_20">Lower back strength.</string>
+    <string name="tip_full_20">Similar to the boat, focus on controlled lifting of the upper and lower body simultaneously.</string>
+
+    <string name="tip_title_21">Step-ups</string>
+    <string name="tip_desc_21">Leg power.</string>
+    <string name="tip_full_21">Step up onto a sturdy platform and back down. Alternate legs for 20 reps.</string>
+
+    <string name="tip_title_22">Full Bridge</string>
+    <string name="tip_desc_22">Flexibility and glutes.</string>
+    <string name="tip_full_22">Push your body up into an arch from a lying position. Hold carefully and breathe.</string>
+
+    <string name="tip_title_23">Russian Twists</string>
+    <string name="tip_desc_23">Rotational strength.</string>
+    <string name="tip_full_23">Sit with knees bent and rotate your torso from side to side. Total 30 twists.</string>
+
+    <string name="tip_title_24">Wall Push-ups</string>
+    <string name="tip_desc_24">Gentle upper body strength.</string>
+    <string name="tip_full_24">Stand facing a wall and push away using your arms. Great for focus on form.</string>
+
+    <string name="tip_title_25">Calf Raises</string>
+    <string name="tip_desc_25">Strong calves.</string>
+    <string name="tip_full_25">Stand straight and lift your heels as high as possible. 3 sets of 20 repetitions.</string>
+
+    <string name="tip_title_26">Arm Curls</string>
+    <string name="tip_desc_26">Bicep work.</string>
+    <string name="tip_full_26">Use weights or water bottles. Bend your elbows to lift the weight toward your shoulders.</string>
+
+    <string name="tip_title_27">Downward Dog</string>
+    <string name="tip_desc_27">Full body stretch.</string>
+    <string name="tip_full_27">Form an inverted "V" with your body, stretching your hamstrings and shoulders.</string>
+
+    <string name="tip_title_28">Butt Kicks</string>
+    <string name="tip_desc_28">Leg warmup.</string>
+    <string name="tip_full_28">Jog in place, kicking your heels back to touch your glutes for 60 seconds.</string>
+
+    <string name="tip_title_29">Bench Press</string>
+    <string name="tip_desc_29">Chest power.</string>
+    <string name="tip_full_29">Lie on your back and push weights upward from your chest level. Control the descent.</string>
+
+    <string name="tip_title_30">Longitudinal Splits</string>
+    <string name="tip_desc_30">Deep leg stretch.</string>
+    <string name="tip_full_30">Slowly stretch your legs into a front-to-back split. Hold and breathe deeply.</string>
 </resources>
