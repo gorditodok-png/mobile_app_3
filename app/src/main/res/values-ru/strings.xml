@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">30 дней фитнеса</string>
+    <string name="day_format">День %d</string>
+    <string name="detail_title">Детали упражнения</string>
+
+    <string name="tip_title_1">Утренняя растяжка</string>
+    <string name="tip_desc_1">Разбудите свои мышцы.</string>
+    <string name="tip_full_1">Потратьте 10 минут на растяжку, чтобы улучшить гибкость и кровоток после пробуждения.</string>
+
+    <string name="tip_title_2">Базовые приседания</string>
+    <string name="tip_desc_2">Сила ваших ног.</string>
+    <string name="tip_full_2">3 подхода по 15 приседаний. Держите спину прямо и следите, чтобы колени не выходили за носки.</string>
+
+    <string name="tip_title_3">Классическая планка</string>
+    <string name="tip_desc_3">Стабильность кора.</string>
+    <string name="tip_full_3">Удерживайте планку 45–60 секунд. Держите тело ровно от головы до пяток.</string>
+
+    <string name="tip_title_4">Отжимания</string>
+    <string name="tip_desc_4">Сила верхней части тела.</string>
+    <string name="tip_full_4">3 подхода по 12 отжиманий. Держите пресс в напряжении, локти под углом 45 градусов.</string>
+
+    <string name="tip_title_5">Подтягивания</string>
+    <string name="tip_desc_5">Сила тяги.</string>
+    <string name="tip_full_5">Тяните себя вверх до подбородка над перекладиной, затем медленно опускайтесь. Используйте помощь, если нужно.</string>
+
+    <string name="tip_title_6">Выпады</string>
+    <string name="tip_desc_6">Баланс и ягодицы.</string>
+    <string name="tip_full_6">По 12 выпадов на каждую ногу. Делайте шаг вперед и опускайте бедра до угла 90 градусов.</string>
+
+    <string name="tip_title_7">Прогулка</string>
+    <string name="tip_desc_7">Активное восстановление.</string>
+    <string name="tip_full_7">Совершите 30-минутную энергичную прогулку на свежем воздухе. Держите ровный темп.</string>
+
+    <string name="tip_title_8">Лодочка</string>
+    <string name="tip_desc_8">Поясница и кор.</string>
+    <string name="tip_full_8">Лежа на животе, оторвите руки и ноги от пола. Удерживайте положение 5 секунд.</string>
+
+    <string name="tip_title_9">Берпи</string>
+    <string name="tip_desc_9">Главное испытание.</string>
+    <string name="tip_full_9">Присядьте, прыгните в планку, вернитесь и выпрыгните вверх. Сделайте 10–15 раз.</string>
+
+    <string name="tip_title_10">Скручивания</string>
+    <string name="tip_desc_10">Формируем пресс.</string>
+    <string name="tip_full_10">3 подхода по 20 раз. Оторвите только лопатки от пола, не напрягая шею.</string>
+
+    <string name="tip_title_11">Высокие колени</string>
+    <string name="tip_desc_11">Интенсивное кардио.</string>
+    <string name="tip_full_11">Бег на месте, поднимая колени до уровня талии в течение 60 секунд.</string>
+
+    <string name="tip_title_12">Стульчик</string>
+    <string name="tip_desc_12">Изометрическая нагрузка.</string>
+    <string name="tip_full_12">Прислонитесь к стене и "сидите" в воздухе 45 секунд. Бедра должны быть параллельны полу.</string>
+
+    <string name="tip_title_13">Альпинист</string>
+    <string name="tip_desc_13">Пресс и скорость.</string>
+    <string name="tip_full_13">В упоре лежа быстро подтягивайте колени к груди в течение 45 секунд.</string>
+
+    <string name="tip_title_14">Велосипед</string>
+    <string name="tip_desc_14">Косые мышцы пресса.</string>
+    <string name="tip_full_14">Тяните локоть к противоположному колену в велосипедном движении. По 20 раз на сторону.</string>
+
+    <string name="tip_title_15">Подъем ног</string>
+    <string name="tip_desc_15">Нижний пресс.</string>
+    <string name="tip_full_15">Медленно поднимайте прямые ноги до 90 градусов и опускайте, не касаясь пола. 3 подхода по 12 раз.</string>
+
+    <string name="tip_title_16">Ягодичный мостик</string>
+    <string name="tip_desc_16">Задняя цепь мышц.</string>
+    <string name="tip_full_16">Лежа на спине, поднимите таз к потолку. Сильно сжимайте ягодицы в верхней точке.</string>
+
+    <string name="tip_title_17">Бой с тенью</string>
+    <string name="tip_desc_17">Координация.</string>
+    <string name="tip_full_17">Боксируйте в воздухе в течение 3 минут. Двигайтесь на носках и держите пресс в напряжении.</string>
+
+    <string name="tip_title_18">Боковая планка</string>
+    <string name="tip_desc_18">Боковая стабильность.</string>
+    <string name="tip_full_18">По 30 секунд на каждую сторону. Опирайтесь на локоть и боковую часть стопы.</string>
+
+    <string name="tip_title_19">Обратные отжимания</string>
+    <string name="tip_desc_19">Проработка трицепса.</string>
+    <string name="tip_full_19">Используйте стул. Сгибайте локти, опуская тело, и выталкивайте обратно.</string>
+
+    <string name="tip_title_20">Супермен</string>
+    <string name="tip_desc_20">Сила поясницы.</string>
+    <string name="tip_full_20">Повторяем упражнение для спины. Сосредоточьтесь на плавности движений.</string>
+
+    <string name="tip_title_21">Зашагивания</string>
+    <string name="tip_desc_21">Сила ног.</string>
+    <string name="tip_full_21">Шагайте на устойчивую платформу и обратно. Чередуйте ноги, 20 повторов.</string>
+
+    <string name="tip_title_22">Мостик</string>
+    <string name="tip_desc_22">Гибкость спины.</string>
+    <string name="tip_full_22">Вытолкните тело вверх из положения лежа, образуя арку. Дышите глубоко и осторожно.</string>
+
+    <string name="tip_title_23">Русский твист</string>
+    <string name="tip_desc_23">Вращательная сила.</string>
+    <string name="tip_full_23">Сидя на полу, отклонитесь и вращайте корпус вправо-влево. Всего 30 вращений.</string>
+
+    <string name="tip_title_24">Отжимания от стены</string>
+    <string name="tip_desc_24">Легкая нагрузка.</string>
+    <string name="tip_full_24">Встаньте лицом к стене и отжимайтесь от нее руками. Хорошо для отработки формы.</string>
+
+    <string name="tip_title_25">Подъем на носки</string>
+    <string name="tip_desc_25">Крепкие икры.</string>
+    <string name="tip_full_25">Встаньте прямо и максимально поднимите пятки. 3 подхода по 20 раз.</string>
+
+    <string name="tip_title_26">Сгибания рук</string>
+    <string name="tip_desc_26">Работа на бицепс.</string>
+    <string name="tip_full_26">Используйте гантели или бутылки. Сгибайте локти, подтягивая вес к плечам.</string>
+
+    <string name="tip_title_27">Собака мордой вниз</string>
+    <string name="tip_desc_27">Растяжка всего тела.</string>
+    <string name="tip_full_27">Образуйте телом перевернутую букву «V», растягивая спину и заднюю поверхность бедер.</string>
+
+    <string name="tip_title_28">Захлест голени</string>
+    <string name="tip_desc_28">Разминка ног.</string>
+    <string name="tip_full_28">Бег на месте, стараясь пятками коснуться ягодиц. 60 секунд.</string>
+
+    <string name="tip_title_29">Жим лежа</string>
+    <string name="tip_desc_29">Сила грудных мышц.</string>
+    <string name="tip_full_29">Лежа на спине, выжимайте вес вверх от груди. Контролируйте опускание.</string>
+
+    <string name="tip_title_30">Шпагат вдоль</string>
+    <string name="tip_desc_30">Глубокая растяжка.</string>
+    <string name="tip_full_30">Медленно растягивайтесь в продольный шпагат. Удерживайте положение и дышите глубоко.</string>
+</resources>
